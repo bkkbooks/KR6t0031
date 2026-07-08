@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0031/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0031/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0031_001-T.yaml, hash: 'sha256:ef7fa9df3cc1106d503881911a7b4e1cfb30218a9f72e2922799538a8e92fd07'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0031_001-T.markers.yaml, hash: 'sha256:e79a321c5de1a12860538b2606b683682856dabfd9755fb12abf1ba29a99016e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10142
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0031_T_001-0190a19.h.1
+    span:
+    - body
+    - 0
+    - 10142
+  label: 華嚴宗要義一卷
+  type: section
+  level: 2
+metadata:
+  title: 華嚴宗要義
+  identifiers:
+    krp: KR6t0031
+    canon: T
+    vol: '72'
+    'no': '2335'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0031.xml
+  edition:
+    short: T
+hash: sha256:898877b45bf93c0ae1c025f17056db070c6d5ad8563062d0d88d2122486b22dc
